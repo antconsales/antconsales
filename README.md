@@ -2,15 +2,19 @@
 
 **JS/TS & React Native developer obsessed with AI.**
 
-I build things that think, evolve, and trade.
+I build things that think, evolve, and trade — all running locally.
 
-### What I'm working on
+---
 
-- **[Antonio Evo](https://github.com/antconsales/antonio_evo_minipc)** - Proto-AGI Cognitive Runtime. Local-first AI assistant where code decides, models do not.
-- **[VAEL](https://github.com/antconsales/vael)** - Virtual Artificial Evolving Lifeforms. Digital creatures that evolve language, culture, and consciousness.
-- **[QuantMind](https://github.com/antconsales/QuantMind)** - AI-powered crypto trading bot with LLM sentiment analysis and reinforcement learning.
-- **[COSMO UI](https://github.com/antconsales/cosmo-ui)** - AI-first wearable-ready UI framework.
-- **[SETLY](https://github.com/antconsales/SETLY)** - Minimalist workout tracker. Track, don't guess.
+### Featured Projects
+
+| Project | Description | Stack |
+|---------|-------------|-------|
+| **[SETLY](https://github.com/antconsales/SETLY)** | Minimalist workout tracker with on-device AI, gamification & PR detection | `React Native` `Expo` `SQLite` `llama.rn` |
+| **[Antonio Evo](https://github.com/antconsales/antonio-evo)** | Proto-AGI Cognitive Runtime — local-first AI where code decides, models do not | `Python` `FastAPI` `Ollama` `Electron` |
+| **[VAEL](https://github.com/antconsales/vael)** | Virtual Artificial Evolving Lifeforms — digital creatures that evolve language & consciousness | `TypeScript` `NEAT` `Q-Learning` |
+| **[QuantMind](https://github.com/antconsales/QuantMind)** | AI crypto trading bot with LLM sentiment analysis & reinforcement learning | `Python` `Binance` `Raspberry Pi` |
+| **[COSMO UI](https://github.com/antconsales/cosmo-ui)** | AI-first wearable-ready UI framework — 16 components, 4 AI providers | `TypeScript` `React` |
 
 ### Stack
 
